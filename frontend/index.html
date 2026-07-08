@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Task Manager</h1>
+      <p class="subtitle">C++ backend · HTML/CSS/JS frontend</p>
+    </header>
+
+    <form id="task-form">
+      <input
+        type="text"
+        id="task-title"
+        placeholder="What needs to be done?"
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Add Task</button>
+    </form>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="done">Done</button>
+    </div>
+
+    <ul id="task-list"></ul>
+
+    <p id="empty-state" class="empty-state" hidden>No tasks yet — add one above.</p>
+    <p id="error-state" class="error-state" hidden></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Build artifacts
+backend/build/
+backend/task_manager
+*.o
+*.exe
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
+*.swp
